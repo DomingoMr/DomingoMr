@@ -2,6 +2,8 @@
 
 ### Senior Backend & Blockchain Engineer
 
+Open to remote roles · [domingo.mrodenas@outlook.es](mailto:domingo.mrodenas@outlook.es)
+
 I build backend services and blockchain applications, connecting APIs, databases and smart contracts. My core stack is **Java, Spring Boot, Web3j, PostgreSQL and Solidity**, with experience across permissioned Hyperledger networks and public EVM networks.
 
 My work includes **CBDC payments, asset tokenization and delivery versus payment (DvP)**. I have also developed applications as CTO at ETREE and taught on postgraduate blockchain programmes at EBIS Education.
@@ -22,7 +24,7 @@ Email and SMS notification management with persistent delivery states, recovery 
 
 **Java · Spring Boot · Web3j · PostgreSQL · Solidity**
 
-[Source and documentation](https://github.com/DomingoMr/mis-cobros)
+[Source and documentation](https://github.com/DomingoMr/verifiable-notifications)
 
 ### Optimis — home-care scheduling backend
 
