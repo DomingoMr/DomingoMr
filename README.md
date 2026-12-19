@@ -10,7 +10,7 @@ My work includes **CBDC payments, asset tokenization and delivery versus payment
 
 ## Professional background
 
-- **Minsait:** primary developer on two financial pilots covering digital payments and asset tokenization. The wholesale CBDC and tokenized-bond pilot was developed in collaboration with **Banco de España**. I also contributed Solidity contracts to **ISBE**, working with developers from several companies. [Pilot report](https://www.minsait.com/cms-content/importacion/newsroom_documents/el_futuro_del_dinero_digital_tokenizacion_y_cbdcs.pdf#page=11).
+- **Minsait:** primary developer on two financial pilots covering digital payments and asset tokenization. The wholesale CBDC and tokenized-bond pilot was developed in collaboration with **Banco de España**. I also contributed Solidity contracts to **ISBE (Spain’s Blockchain Services Infrastructure)**, working with developers from several companies. [Pilot report](https://www.minsait.com/cms-content/importacion/newsroom_documents/el_futuro_del_dinero_digital_tokenizacion_y_cbdcs.pdf#page=11).
 - **ETREE:** technical decisions and application development as CTO, including notification workflows, home-care scheduling and automated sustainability reporting.
 - **EBIS Education:** lecturer, content director, tutor and assessor on postgraduate blockchain programmes, covering Hyperledger Fabric, Ethereum and related technologies.
 
