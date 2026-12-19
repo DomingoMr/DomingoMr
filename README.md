@@ -32,13 +32,13 @@ Weekly planning that combines worker availability, visit windows, continuity of 
 
 [Source and documentation](https://github.com/DomingoMr/optimis-portfolio)
 
-### Mousdle — daily guessing game
+### Mousdle Showcase — daily guessing game
 
-A deployed web application with five game modes, browser-saved progress and online leaderboards. Built with React and TypeScript, with Cloudflare Pages Functions and KV for rankings.
+An independent source sample derived from Mousdle, with five game modes and browser-saved progress. It uses fictional characters, original vector artwork and tone cues, plus a local ranking API. The production application is maintained separately.
 
-**React · TypeScript · Cloudflare Pages · Pages Functions · KV**
+**React · TypeScript · Vite · Local HTTP API**
 
-[Play Mousdle](https://www.mousdle.com/) · [Repository](https://github.com/DomingoMr/once-upon-a-guess) · [Technical documentation](https://github.com/DomingoMr/once-upon-a-guess/blob/main/docs/INDICE.md)
+[Source and documentation](https://github.com/DomingoMr/mousdle-showcase) · [Architecture](https://github.com/DomingoMr/mousdle-showcase/blob/main/docs/ARCHITECTURE.md)
 
 ## Technical focus
 
