@@ -6,15 +6,15 @@ Open to remote roles · [domingo.mrodenas@outlook.es](mailto:domingo.mrodenas@ou
 
 I build backend services and blockchain applications, connecting APIs, databases and smart contracts. My core stack is **Java, Spring Boot, Web3j, PostgreSQL and Solidity**, with experience across permissioned Hyperledger networks and public EVM networks.
 
-My work includes **CBDC payments, asset tokenization and delivery versus payment (DvP)**. I have also developed applications as CTO at ETREE and taught on postgraduate blockchain programmes at EBIS Education.
+My work includes **CBDC payments, asset tokenization and delivery versus payment (DvP)**. I have also developed applications as CTO at ETREE and taught on postgraduate blockchain programmes at EBIS Business Techschool.
 
-[LinkedIn](https://www.linkedin.com/in/domingo-martinez-rodenas-888499120/) · [Blockchain education on YouTube](https://www.youtube.com/@bigbangblock)
+[LinkedIn](https://www.linkedin.com/in/domingomartinezrodenas/) · [Blockchain education on YouTube](https://www.youtube.com/@bigbangblock)
 
 ## Professional background
 
 - **Minsait:** primary developer on two financial pilots covering digital payments and asset tokenization. The wholesale CBDC and tokenized-bond pilot was developed in collaboration with **Banco de España**. I also contributed Solidity contracts to **ISBE (Spain’s Blockchain Services Infrastructure)**, working with developers from several companies. [Pilot report](https://www.minsait.com/cms-content/importacion/newsroom_documents/el_futuro_del_dinero_digital_tokenizacion_y_cbdcs.pdf#page=11) · [Team acknowledgement (LinkedIn)](https://www.linkedin.com/posts/vivian-clavel-diaz_cbdc-digitalassets-tokenization-activity-7312939760245706752-ztmy).
 - **ETREE:** technical decisions and application development as CTO, including notification workflows, home-care scheduling and automated sustainability reporting.
-- **EBIS Education:** lecturer, content director, tutor and assessor on postgraduate blockchain programmes, covering Hyperledger Fabric, Ethereum and related technologies.
+- **EBIS Business Techschool:** lecturer, content director, tutor and assessor on postgraduate blockchain programmes, covering Hyperledger Fabric, Ethereum and related technologies.
 
 ## Selected projects
 
